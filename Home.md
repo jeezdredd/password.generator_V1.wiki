@@ -13,17 +13,17 @@
 # Example
 Here is an example of how to use the program:
 
-`$ python password_generator.py
+```$ python password_generator.py
 
 Enter the desired password length: 16
 Include numbers in the password? (y/n): y
 Include symbols in the password? (y/n): y
 
-Generated password: !m#9^&*P6$T%G-z`
+Generated password: !m#9^&*P6$T%G-z```
 
 ## To memorize the password, simply run the program again and enter the password when prompted.
 
-`$ python password_generator.py
+```$ python password_generator.py
 
 Enter the desired password length: 16
 Include numbers in the password? (y/n): y
@@ -31,7 +31,7 @@ Include symbols in the password? (y/n): y
 
 Enter a previous password to memorize: !m#9^&*P6$T%G-z
 
-Password memorized.`
+Password memorized.```
 
 ### You can now use the list of previous passwords to generate new passwords for other accounts.
 
